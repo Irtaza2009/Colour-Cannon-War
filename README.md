@@ -10,7 +10,7 @@ The game is built completely from scratch in Unity! All assets and 3d models hav
 
 ## Demo Video
 
-![Gameplay Demo Video](Images/Demo.mp4)
+![Gameplay Demo Video](Images/WOMC-Demo.gif)
 
 ## Demo Images
 
